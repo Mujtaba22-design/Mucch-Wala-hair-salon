@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mucch Wala | Admin Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background: #f3f4f6; color: #1f2937; font-family: sans-serif; }
+        .card { background: white; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); padding: 1.5rem; }
+        input:focus, textarea:focus { border-color: #000; outline: none; ring: 2px; ring-color: black; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-4xl mx-auto">
+        <div class="flex justify-between items-center mb-8 flex-wrap gap-4">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-900"><i class="fa-solid fa-user-shield mr-2"></i> Mucch Wala Admin</h1>
+                <p class="text-sm text-gray-500">Manage Branch 3 Content</p>
+            </div>
+            <div class="flex gap-2">
+                <button onclick="resetData()" class="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg font-bold text-sm hover:bg-gray-300 transition-colors">Reset</button>
+                <button onclick="saveData()" class="bg-black text-white px-6 py-2 rounded-lg font-bold text-sm hover:bg-gray-800 transition-colors shadow-lg">Save Changes</button>
+            </div>
+        </div>
+
+        <div class="grid gap-6">
+            <!-- General Settings -->
+            <div class="card">
+                <h2 class="text-lg font-bold mb-4 border-b pb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-info text-gray-400"></i> General Info
+                </h2>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">WhatsApp / Phone Number</label>
+                        <input id="phone" type="text" placeholder="+92..." class="w-full border rounded-lg p-2 transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Brand Accent Color</label>
+                        <div class="flex gap-2">
+                            <input id="accentColor" type="color" class="h-10 w-20 border rounded-lg p-1 cursor-pointer">
+                            <input id="accentHex" type="text" placeholder="#C5A059" class="w-full border rounded-lg p-2 text-sm uppercase">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Section -->
+            <div class="card">
+                <h2 class="text-lg font-bold mb-4 border-b pb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-image text-gray-400"></i> Hero Section
+                </h2>
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Main Heading (HTML tags allowed)</label>
+                        <input id="heroTitle" type="text" class="w-full border rounded-lg p-2">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Hero Subtitle Text</label>
+                        <textarea id="heroSubtitle" class="w-full border rounded-lg p-2 h-20 resize-none"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Background Image URL</label>
+                        <input id="heroImageUrl" type="text" placeholder="https://images.unsplash.com/..." class="w-full border rounded-lg p-2">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Editor -->
+            <div class="card">
+                <div class="flex justify-between items-center mb-4 border-b pb-2">
+                    <h2 class="text-lg font-bold flex items-center gap-2">
+                        <i class="fa-solid fa-list-check text-gray-400"></i> Service Menu
+                    </h2>
+                    <button onclick="addService()" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full font-bold hover:bg-blue-100 transition-colors">
+                        <i class="fa-solid fa-plus mr-1"></i> Add New
+                    </button>
+                </div>
+                <div id="services-list" class="space-y-4">
+                    <!-- Dynamic Service Inputs -->
+                </div>
+            </div>
+            
+            <div class="flex flex-col items-center justify-center text-gray-400 text-xs py-10 gap-2">
+                <p><i class="fa-solid fa-laptop-code mr-1"></i> Changes are stored in your browser's local memory.</p>
+                <a href="index.html" class="flex items-center gap-1 text-black font-bold hover:underline">
+                    <i class="fa-solid fa-eye"></i> Preview Live Website
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sync Color Picker with HEX input
+        const colorPicker = document.getElementById('accentColor');
+        const colorHex = document.getElementById('accentHex');
+        colorPicker.addEventListener('input', (e) => colorHex.value = e.target.value.toUpperCase());
+        colorHex.addEventListener('input', (e) => colorPicker.value = e.target.value);
+
+        let settings = JSON.parse(localStorage.getItem('mucchWalaSettings')) || {
+            phone: "+92 51 2728849",
+            accentColor: "#C5A059",
+            heroTitle: "Define Your <span class='text-gold-gradient'>Confidence</span><br>Through Style",
+            heroSubtitle: "Experience the pinnacle of modern grooming at Bahria Town's highest-rated lounge. From sharp skin fades to master beard styling.",
+            heroImageUrl: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=2000",
+            services: [
+                { name: "Modern Haircut", price: "800", desc: "Precision cutting tailored to your face shape and personality." },
+                { name: "Skin Fade / Taper", price: "600", desc: "The sharpest fades in Rawalpindi. Seamless transitions, clean lines." },
+                { name: "Beard Sculpting", price: "500", desc: "Shape, trim, and lineup. Hot towel finish for the ultimate look." }
+            ]
+        };
+
+        function init() {
+            document.getElementById('phone').value = settings.phone;
+            document.getElementById('accentColor').value = settings.accentColor;
+            document.getElementById('accentHex').value = settings.accentColor.toUpperCase();
+            document.getElementById('heroTitle').value = settings.heroTitle;
+            document.getElementById('heroSubtitle').value = settings.heroSubtitle;
+            document.getElementById('heroImageUrl').value = settings.heroImageUrl;
+            renderServiceEditor();
+        }
+
+        function renderServiceEditor() {
+            const list = document.getElementById('services-list');
+            list.innerHTML = settings.services.map((s, idx) => `
+                <div class="flex gap-3 items-start bg-gray-50 p-4 rounded-xl border border-gray-100 group">
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <div class="md:col-span-1">
+                            <label class="text-[10px] font-bold text-gray-400 uppercase">Service Name</label>
+                            <input onchange="updateService(${idx}, 'name', this.value)" value="${s.name}" class="w-full text-sm border rounded p-2">
+                        </div>
+                        <div class="md:col-span-1">
+                            <label class="text-[10px] font-bold text-gray-400 uppercase">Price (Rs.)</label>
+                            <input onchange="updateService(${idx}, 'price', this.value)" value="${s.price}" class="w-full text-sm border rounded p-2">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="text-[10px] font-bold text-gray-400 uppercase">Short Description</label>
+                            <input onchange="updateService(${idx}, 'desc', this.value)" value="${s.desc}" class="w-full text-sm border rounded p-2">
+                        </div>
+                    </div>
+                    <button onclick="removeService(${idx})" class="mt-5 text-gray-300 hover:text-red-500 transition-colors p-2">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function updateService(idx, key, val) {
+            settings.services[idx][key] = val;
+        }
+
+        function addService() {
+            settings.services.push({ name: "New Service", price: "0", desc: "Short description of the service" });
+            renderServiceEditor();
+        }
+
+        function removeService(idx) {
+            if(confirm("Delete this service?")) {
+                settings.services.splice(idx, 1);
+                renderServiceEditor();
+            }
+        }
+
+        function saveData() {
+            settings.phone = document.getElementById('phone').value;
+            settings.accentColor = document.getElementById('accentHex').value;
+            settings.heroTitle = document.getElementById('heroTitle').value;
+            settings.heroSubtitle = document.getElementById('heroSubtitle').value;
+            settings.heroImageUrl = document.getElementById('heroImageUrl').value;
+            
+            localStorage.setItem('mucchWalaSettings', JSON.stringify(settings));
+            
+            // Visual feedback
+            const btn = event.target;
+            const originalText = btn.innerText;
+            btn.innerText = "Saved!";
+            btn.classList.replace('bg-black', 'bg-green-600');
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.replace('bg-green-600', 'bg-black');
+            }, 2000);
+        }
+
+        function resetData() {
+            if(confirm("This will clear all custom edits and return to default. Continue?")) {
+                localStorage.removeItem('mucchWalaSettings');
+                location.reload();
+            }
+        }
+
+        init();
+    </script>
+</body>
+</html>
