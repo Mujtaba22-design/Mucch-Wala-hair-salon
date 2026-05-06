@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mucch Wala Hair Salon | Branch 3 Bahria Town Rawalpindi</title>
+    <meta name="description" content="Experience premium men's grooming at Mucch Wala Branch 3, Bahria Town Phase 4. Expert fades, beard styling, and luxury massages. Open till 2 AM.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bormioli:wght@700&family=Inter:wght@300;400;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animate On Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#0a0a0a',
+                            charcoal: '#1a1a1a',
+                            gold: '#C5A059',
+                            goldLight: '#E2C28E',
+                            gray: '#2d2d2d',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Oswald', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #8E6D2F 100%);
+        }
+
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #F1D39B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card {
+            background: rgba(45, 45, 45, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(197, 160, 89, 0.1);
+        }
+
+        .service-card:hover {
+            border-color: #C5A059;
+            transform: translateY(-5px);
+        }
+
+        .sticky-cta {
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.5);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 10px;
+        }
+
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(10,10,10,0.4) 0%, rgba(10,10,10,1) 100%);
+        }
+
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(197, 160, 89, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
+        }
+        .animate-pulse-gold {
+            animation: pulse-gold 2s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-brand-black/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 gold-gradient rounded-lg flex items-center justify-center">
+                    <i class="fa-solid fa-scissors text-brand-black text-xl"></i>
+                </div>
+                <span class="font-display text-xl uppercase tracking-tighter">Mucch Wala <span class="text-brand-gold">B3</span></span>
+            </div>
+            <div class="hidden md:flex gap-8 items-center text-sm font-medium uppercase tracking-widest">
+                <a href="#services" class="hover:text-brand-gold transition-colors">Services</a>
+                <a href="#about" class="hover:text-brand-gold transition-colors">About</a>
+                <a href="#gallery" class="hover:text-brand-gold transition-colors">Gallery</a>
+                <a href="#contact" class="hover:text-brand-gold transition-colors">Contact</a>
+            </div>
+            <a href="tel:+92512728849" class="hidden md:block gold-gradient text-brand-black px-6 py-2 rounded-full font-bold text-sm uppercase">
+                Call Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center pt-20">
+        <div class="absolute inset-0 z-0">
+            <!-- Modern Barber Shop Background (Visual representation) -->
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=2000" alt="Premium Barber Shop" class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 w-full">
+            <div class="max-w-3xl" data-aos="fade-up">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-gold/10 border border-brand-gold/30 text-brand-gold text-xs font-bold uppercase tracking-widest mb-6">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-gold opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-gold"></span>
+                    </span>
+                    Open Till 2 AM
+                </div>
+                <h1 class="text-5xl md:text-7xl font-display font-bold uppercase leading-tight mb-6">
+                    Define Your <span class="text-gold-gradient">Confidence</span><br>Through Style
+                </h1>
+                <p class="text-gray-400 text-lg md:text-xl mb-10 leading-relaxed max-w-xl">
+                    Experience the pinnacle of modern grooming at Bahria Town's highest-rated lounge. From sharp skin fades to master beard styling.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/92512728849" target="_blank" class="gold-gradient text-brand-black px-8 py-4 rounded-lg font-bold text-lg text-center uppercase transition-transform active:scale-95 shadow-xl animate-pulse-gold">
+                        Book Appointment
+                    </a>
+                    <a href="tel:+92512728849" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-lg font-bold text-lg text-center uppercase border border-white/10 transition-all">
+                        <i class="fa-solid fa-phone mr-2"></i> Call Now
+                    </a>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="mt-12 flex flex-wrap gap-6 items-center border-t border-white/10 pt-8">
+                    <div class="flex items-center gap-2">
+                        <div class="flex text-brand-gold">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <span class="font-bold">4.8 Rating</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-solid fa-users text-brand-gold"></i>
+                        <span>280+ Reviews</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-solid fa-award text-brand-gold"></i>
+                        <span>Pro Barbers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-brand-black">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+                <div class="glass-card p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fa-solid fa-hand-sparkles text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="font-bold uppercase tracking-wide">Hygienic</h3>
+                    <p class="text-xs text-gray-500 mt-2">100% Sanitized Tools</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fa-solid fa-mug-hot text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="font-bold uppercase tracking-wide">Lounge Experience</h3>
+                    <p class="text-xs text-gray-500 mt-2">Premium Atmosphere</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fa-solid fa-clock text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="font-bold uppercase tracking-wide">Late Hours</h3>
+                    <p class="text-xs text-gray-500 mt-2">Open till 2:00 AM</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fa-solid fa-user-tie text-3xl text-brand-gold mb-4"></i>
+                    <h3 class="font-bold uppercase tracking-wide">Expert Staff</h3>
+                    <p class="text-xs text-gray-500 mt-2">Certified Stylists</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-brand-charcoal">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-brand-gold font-bold uppercase tracking-widest text-sm mb-4">The Service Menu</h2>
+                <h3 class="text-4xl md:text-5xl font-display font-bold uppercase">Crafting Your Identity</h3>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="service-card glass-card p-8 rounded-3xl transition-all duration-300 relative overflow-hidden group" data-aos="fade-up">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-scissors"></i>
+                        </div>
+                        <span class="text-brand-gold font-bold">Rs. 800+</span>
+                    </div>
+                    <h4 class="text-xl font-bold uppercase mb-2">Modern Haircut</h4>
+                    <p class="text-gray-400 text-sm mb-6">Precision cutting tailored to your face shape and personality.</p>
+                    <div class="flex items-center gap-2 text-xs text-brand-gold uppercase font-bold tracking-tighter">
+                        <span class="bg-brand-gold/10 px-2 py-1 rounded">Consultation Included</span>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card glass-card p-8 rounded-3xl transition-all duration-300 relative border-brand-gold/40" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-4 right-4 bg-brand-gold text-brand-black text-[10px] font-black px-3 py-1 rounded-full uppercase">Most Popular</div>
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-razor-blade"></i>
+                        </div>
+                        <span class="text-brand-gold font-bold">Rs. 600+</span>
+                    </div>
+                    <h4 class="text-xl font-bold uppercase mb-2">Skin Fade / Taper</h4>
+                    <p class="text-gray-400 text-sm mb-6">The sharpest fades in Rawalpindi. Seamless transitions, clean lines.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card glass-card p-8 rounded-3xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-beard"></i>
+                        </div>
+                        <span class="text-brand-gold font-bold">Rs. 500+</span>
+                    </div>
+                    <h4 class="text-xl font-bold uppercase mb-2">Beard Sculpting</h4>
+                    <p class="text-gray-400 text-sm mb-6">Shape, trim, and lineup. Hot towel finish for the ultimate look.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card glass-card p-8 rounded-3xl transition-all duration-300" data-aos="fade-up">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+                        <span class="text-brand-gold font-bold">Rs. 1000+</span>
+                    </div>
+                    <h4 class="text-xl font-bold uppercase mb-2">Head Massage & Wash</h4>
+                    <p class="text-gray-400 text-sm mb-6">Relaxation at its best. Stress-relief massage and premium wash.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card glass-card p-8 rounded-3xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-12 h-12 rounded-full border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-face-smile"></i>
+                        </div>
+                        <span class="text-brand-gold font-bold">Rs. 1500+</span>
+                    </div>
+                    <h4 class="text-xl font-bold uppercase mb-2">Premium Facial</h4>
+                    <p class="text-gray-400 text-sm mb-6">Deep cleansing and hydration to keep your skin glowing.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card bg-brand-gold p-8 rounded-3xl text-brand-black shadow-2xl shadow-brand-gold/20" data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="text-2xl font-display font-bold uppercase mb-2">The Groom's Package</h4>
+                    <p class="font-medium mb-6">Everything you need for the big day or special events.</p>
+                    <ul class="text-sm space-y-2 mb-8">
+                        <li><i class="fa-solid fa-check mr-2"></i> Custom Hair Styling</li>
+                        <li><i class="fa-solid fa-check mr-2"></i> Signature Beard Styling</li>
+                        <li><i class="fa-solid fa-check mr-2"></i> Facial & Mask</li>
+                        <li><i class="fa-solid fa-check mr-2"></i> Head & Shoulder Massage</li>
+                    </ul>
+                    <a href="https://wa.me/92512728849" class="block w-full text-center bg-brand-black text-brand-gold py-3 rounded-lg font-bold uppercase text-sm">Inquire Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Experience -->
+    <section id="about" class="py-20 bg-brand-black relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="w-full lg:w-1/2 relative" data-aos="fade-right">
+                    <div class="aspect-square rounded-3xl overflow-hidden border-2 border-brand-gold/20">
+                        <img src="https://images.unsplash.com/photo-1593702295094-ada74bc4a149?auto=format&fit=crop&q=80&w=1000" alt="Mucch Wala Interior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-10 -right-10 hidden md:block glass-card p-8 rounded-2xl border-brand-gold">
+                        <div class="text-4xl font-display font-bold text-brand-gold">10+</div>
+                        <div class="text-xs uppercase tracking-widest font-bold">Years of Trust</div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2" data-aos="fade-left">
+                    <h2 class="text-brand-gold font-bold uppercase tracking-widest text-sm mb-4">Legacy of Confidence</h2>
+                    <h3 class="text-4xl md:text-5xl font-display font-bold uppercase mb-8 leading-tight">Beyond a Haircut—It's an <span class="text-gold-gradient">Experience</span></h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Mucch Wala Branch 3 isn't just a salon; it's a destination for the modern man. We understand that your hair and beard are reflections of your personality. Our master barbers combine traditional precision with contemporary trends to ensure you walk out feeling like the best version of yourself.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="mt-1 text-brand-gold"><i class="fa-solid fa-circle-check"></i></div>
+                            <div>
+                                <h5 class="font-bold uppercase text-sm">Consultative Approach</h5>
+                                <p class="text-gray-500 text-xs mt-1">We study your face shape before we ever pick up the scissors.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="mt-1 text-brand-gold"><i class="fa-solid fa-circle-check"></i></div>
+                            <div>
+                                <h5 class="font-bold uppercase text-sm">Premium Products</h5>
+                                <p class="text-gray-500 text-xs mt-1">Only using professional-grade styling gels, waxes, and treatments.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-brand-charcoal">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-display font-bold uppercase">What Our Clients Say</h3>
+                <div class="flex items-center justify-center gap-1 mt-4 text-brand-gold">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="text-white ml-2 text-sm font-bold">4.8 on Google</span>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="glass-card p-8 rounded-3xl italic text-gray-300 relative" data-aos="fade-up">
+                    <i class="fa-solid fa-quote-left absolute top-4 left-4 text-brand-gold/20 text-4xl"></i>
+                    <p class="relative z-10 mb-6">"Best fade I've ever had in Bahria Town. The staff is professional and they actually listen to what you want. Highly recommended for young guys."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-brand-black font-bold">H</div>
+                        <div>
+                            <p class="text-white font-bold not-italic text-sm">Hamza Khan</p>
+                            <p class="text-brand-gold text-[10px] uppercase font-bold tracking-widest">Google Local Guide</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="glass-card p-8 rounded-3xl italic text-gray-300 relative" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-quote-left absolute top-4 left-4 text-brand-gold/20 text-4xl"></i>
+                    <p class="relative z-10 mb-6">"The atmosphere is really premium. Love the head massage after the haircut. Branch 3 is definitely more stylish and convenient."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-brand-black font-bold">A</div>
+                        <div>
+                            <p class="text-white font-bold not-italic text-sm">Asad Malik</p>
+                            <p class="text-brand-gold text-[10px] uppercase font-bold tracking-widest">Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="glass-card p-8 rounded-3xl italic text-gray-300 relative" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-quote-left absolute top-4 left-4 text-brand-gold/20 text-4xl"></i>
+                    <p class="relative z-10 mb-6">"Clean, hygienic, and trendy. I drive from DHA just to get my beard styled here. The detailing they do is amazing."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-brand-black font-bold">Z</div>
+                        <div>
+                            <p class="text-white font-bold not-italic text-sm">Zain Ul Abideen</p>
+                            <p class="text-brand-gold text-[10px] uppercase font-bold tracking-widest">University Student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Placeholder (Grid of visuals) -->
+    <section id="gallery" class="py-20 bg-brand-black">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-[4/5] rounded-xl overflow-hidden group" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1621605815841-aa8801dbb07c?auto=format&fit=crop&q=80&w=600" alt="Skin Fade" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="aspect-[4/5] rounded-xl overflow-hidden group" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1599351431247-f10b21ce53e2?auto=format&fit=crop&q=80&w=600" alt="Beard Styling" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="aspect-[4/5] rounded-xl overflow-hidden group" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1512690118335-100b465dd897?auto=format&fit=crop&q=80&w=600" alt="Interior" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="aspect-[4/5] rounded-xl overflow-hidden group" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=600" alt="Tools" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section id="contact" class="py-20 bg-brand-charcoal">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div data-aos="fade-up">
+                    <h2 class="text-4xl font-display font-bold uppercase mb-8">Visit The <span class="text-brand-gold">Lounge</span></h2>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-6">
+                            <div class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold flex-shrink-0">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase text-sm mb-1">Our Location</h4>
+                                <p class="text-gray-400 text-sm">Shop#2-GF Plaza#37 Southwest Blvd, Phase 4 Civic Center, Bahria Town Rawalpindi, Pakistan</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <div class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold flex-shrink-0">
+                                <i class="fa-solid fa-phone text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase text-sm mb-1">Phone Number</h4>
+                                <a href="tel:+92512728849" class="text-white font-bold">+92 51 2728849</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <div class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold flex-shrink-0">
+                                <i class="fa-solid fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase text-sm mb-1">Business Hours</h4>
+                                <p class="text-gray-400 text-sm">Daily: 11:00 AM – 2:00 AM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 flex gap-4">
+                        <a href="#" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover:bg-brand-gold hover:text-brand-black transition-all">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover:bg-brand-gold hover:text-brand-black transition-all">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover:bg-brand-gold hover:text-brand-black transition-all">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Simple Form / Map Placeholder -->
+                <div class="rounded-3xl overflow-hidden border border-brand-gold/20 h-[400px]" data-aos="fade-up">
+                    <!-- Google Map Embed Placeholder -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3326.54123456789!2d73.0844!3d33.5285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfeb9d3f18e957%3A0xc39f88c83c267786!2sBahria%20Town%20Phase%204%20Civic%20Center!5e0!3m2!1sen!2spk!4v1620000000000!5m2!1sen!2spk" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-black border-t border-white/5 pt-16 pb-32">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex flex-col items-center gap-6 mb-12">
+                <div class="w-16 h-16 gold-gradient rounded-2xl flex items-center justify-center">
+                    <i class="fa-solid fa-scissors text-brand-black text-3xl"></i>
+                </div>
+                <div>
+                    <h2 class="font-display text-3xl uppercase tracking-tighter">Mucch Wala <span class="text-brand-gold">B3</span></h2>
+                    <p class="text-gray-500 uppercase tracking-widest text-[10px] mt-2 font-bold">Premium Men's Grooming Lounge</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-left border-y border-white/5 py-12 mb-12">
+                <div>
+                    <h5 class="text-white font-bold uppercase text-xs mb-6 tracking-widest">Navigation</h5>
+                    <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                        <li><a href="#" class="hover:text-brand-gold transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition-colors">Services</a></li>
+                        <li><a href="#about" class="hover:text-brand-gold transition-colors">Our Story</a></li>
+                        <li><a href="#gallery" class="hover:text-brand-gold transition-colors">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold uppercase text-xs mb-6 tracking-widest">Top Services</h5>
+                    <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                        <li><a href="#" class="hover:text-brand-gold transition-colors">Skin Fade</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors">Beard Shaping</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors">Groom Styling</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition-colors">Facials</a></li>
+                    </ul>
+                </div>
+                <div class="col-span-2">
+                    <h5 class="text-white font-bold uppercase text-xs mb-6 tracking-widest">Newsletter</h5>
+                    <p class="text-gray-500 text-sm mb-4">Get styling tips and special offers.</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Email address" class="bg-brand-charcoal border border-white/10 px-4 py-2 rounded-lg text-sm w-full focus:outline-none focus:border-brand-gold">
+                        <button class="gold-gradient text-brand-black px-4 py-2 rounded-lg text-xs font-black uppercase">Join</button>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-gray-600 text-[10px] uppercase tracking-widest font-bold">
+                &copy; 2024 Mucch Wala Hair Salon Branch 3. Designed for Confidence.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/92512728849" target="_blank" class="fixed bottom-24 right-6 z-50 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center text-white text-2xl shadow-2xl animate-bounce md:bottom-8">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 md:hidden sticky-cta bg-brand-charcoal/95 backdrop-blur-lg border-t border-white/10 p-4">
+        <div class="grid grid-cols-2 gap-4">
+            <a href="tel:+92512728849" class="bg-white/10 text-white py-3 rounded-xl font-bold text-center text-sm uppercase flex items-center justify-center gap-2">
+                <i class="fa-solid fa-phone"></i> Call
+            </a>
+            <a href="https://wa.me/92512728849" target="_blank" class="gold-gradient text-brand-black py-3 rounded-xl font-black text-center text-sm uppercase shadow-lg flex items-center justify-center gap-2">
+                <i class="fa-solid fa-calendar-check"></i> Book Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50
+        });
+
+        // Smooth Scroll for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-brand-black', 'shadow-2xl');
+                nav.classList.remove('bg-brand-black/80');
+            } else {
+                nav.classList.remove('bg-brand-black', 'shadow-2xl');
+                nav.classList.add('bg-brand-black/80');
+            }
+        });
+    </script>
+</body>
+</html>
